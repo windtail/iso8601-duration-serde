@@ -1,7 +1,7 @@
 use iso8601_duration::Duration as IsoDuration;
 use serde::{Deserialize, Deserializer, Serialize, Serializer};
 use time::Duration;
-use time_core::convert::*;
+use time::unit::*;
 
 /// Serialize an [`time::Duration`] using the well-known ISO 8601 format.
 #[inline]

@@ -10,7 +10,6 @@ description = "A Rust library for serializing and deserializing time::Duration u
 iso8601-duration = { version = "0.2", features = ["serde"] }
 serde = "1"
 time = "0.3"
-time-core = "0.1"
 
 [dev-dependencies]
 serde = { version = "1", features = ["derive"] }
